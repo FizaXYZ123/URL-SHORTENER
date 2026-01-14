@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+  <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1{
+            font-size: 60px;
+        }
+
+        label{
+            font-size: 40px;
+        }
+        input[type="email"], input[type = "password"]{
+            height: 30px;
+            font-size: 20px;
+        }
+
+        input[type="submit"]{
+            height: 45px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            width: 180px;
+            font-size: 20px;
+
+        }
+    </style>
+
+</head>
+<body>
+
+
+    <h1>LOGIN</h1>
+
+    <form action="/user/login" method="post">
+      
+        <label for="email">EMAIL</label><br>
+        <input type="email" name="email" ><br>
+
+        <label for="email">PASSWORD</label><br>
+        <input type="password" name="password" ><br>
+
+        <input type="submit" value="LOGIN">
+        
+    </form>
+    
+</body>
+</html>
